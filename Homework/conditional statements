@@ -1,1 +1,20 @@
+LARGEST OF THREE DIGITS
+_______________________
 
+a = 5
+b = 10
+c = 7
+if a > b and a > c:
+    print("a is the largest")
+elif b > a and b > c:
+    print("b is the largest")
+else:
+    print("c is the largest")
+
+LEAP YEAR
+__________
+year = int(input("enter the year:  "))
+if year % 4 == 0 or year % 400 ==0:
+    print("leap year")
+else:
+    print("not a leap year")
